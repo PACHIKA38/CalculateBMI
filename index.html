@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Calculate BMI</title>
+</head>
+<body>
+    <div class="box-con">
+        <h1>โปรแกรมคำนวณ BMI</h1>
+        <div class="formInput">
+                <label for="bmi-height">ส่วนสูง (เซนติเมตร)</label><br>
+                <input type="text" id="bmi-height" name="bmi-height"><br><br>
+                <label for="bmi-weight">น้ำหนัก (กิโลกรัม)</label><br>
+                <input type="text" id="bmi-weight" name="bmi-weight"><br><br>
+                <!-- <input type="submit" value="คำนวณ"> -->
+                 <div class="TwoButton">
+                    <button onclick="CalculateBMI()">คำนวณ</button>
+                    <button type="reset" onclick="resetResult()">ล้างข้อมูล</button>
+                 </div>
+                
+        </div>
+        <div class="displayResult">
+            <div id="resultBMI"></div>
+            <div id="statusBMI"></div>
+            <div id="desc"></div>
+            <img id="bmi-image" src="">
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
